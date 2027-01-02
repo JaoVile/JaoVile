@@ -4,9 +4,11 @@
 
 [![Portfólio](https://img.shields.io/badge/PORTF%C3%93LIO-111d36?style=for-the-badge&logo=vercel&logoColor=efc36b)](https://joaovilela.vercel.app) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-111d36?style=for-the-badge&logo=linkedin&logoColor=efc36b)](https://www.linkedin.com/in/joao-marcos-ferreira-vilela/) [![E-mail](https://img.shields.io/badge/E--MAIL-111d36?style=for-the-badge&logo=gmail&logoColor=efc36b)](mailto:jaomarfervil@gmail.com)
 
-**Desenvolvedor Full Stack · IA aplicada · Automação**
+**Engenheiro Full-Stack · Integrações de IA, Automação de Mensageria & Operações em Produção**
 <br/>
-Caruaru, Pernambuco 🇧🇷
+**Full-Stack Engineer · AI Integrations, Messaging Automation & Production Operations**
+<br/>
+Caruaru, Pernambuco 🇧🇷 · Aberto a remoto (Brasil + *overlap* manhã EUA/EU)
 
 [🇧🇷 Português](#-português) · [🇺🇸 English](#-english)
 
@@ -18,11 +20,25 @@ Caruaru, Pernambuco 🇧🇷
 
 ### Sobre mim
 
-Sou **João Marcos Ferreira Vilela**, desenvolvedor full stack focado em produtos web, integrações e automação com IA aplicada. Construo sistemas que saem do protótipo e rodam de verdade em produção, da interface ao banco de dados, filas, webhooks e bots.
+Sou **João Marcos Ferreira Vilela**, engenheiro full-stack focado em produtos que rodam de verdade em produção — da interface e API ao banco de dados, filas, webhooks, bots e observabilidade pós-deploy.
 
-Também sou **cofundador e líder técnico do [Gnomon](https://github.com/JaoVile/Gnomon)**, um PWA de navegação interna (*wayfinding*).
+**Idiomas:** Português (nativo) · **Inglês C1 Advanced** (`Duolingo English Test 130, 2026`) · Espanhol (intermediário).
 
-### Produtos e projetos em destaque
+### Experiência
+
+- **Analista de Operações Técnicas — Empresa B2B de Serviços e Automação** *(mar/2026 – atual)*
+  - Plataforma de bots WhatsApp operando em **23 organizações** (14 integradas em 4 meses após padronizar o fluxo de implantação).
+  - Agente de IA multi-agente em produção com **RAG e escalonamento humano**.
+  - Integrações **ERP ↔ WhatsApp em 6 plataformas** (cobrança, boleto e PIX).
+  - **126 entregas técnicas verificadas em 4 meses**.
+  - Confiabilidade em produção: monitoramento de replicação PostgreSQL, backups a cada 2h com rotação de 24 cópias e espelhamento S3, Docker Swarm + Traefik e PM2 cluster.
+- **Cofundador e Engenheiro Full-Stack — [Gnomon](https://github.com/JaoVile/Gnomon)** *(out/2025 – jun/2026)*
+  - PWA de navegação interna (*wayfinding*) com arquitetura TypeScript ponta a ponta e testes E2E em Cypress.
+  - **1º lugar entre as turmas de ADS** e aprovado na **Fase 1 do Programa Centelha 3 Pernambuco**.
+- **Desenvolvedor Web Freelancer** *(2023 – 2025)*
+  - Plataformas web em produção para clientes reais (React/Vite, Next.js + Stripe).
+
+### 6 projetos em destaque
 
 | Projeto | O que entrega |
 | --- | --- |
@@ -33,11 +49,15 @@ Também sou **cofundador e líder técnico do [Gnomon](https://github.com/JaoVil
 | **[api-busca](https://github.com/JaoVile/api-busca)** | Automação de relatórios diários via APIs e WhatsApp, com credenciais criptografadas (`AES-256-GCM`), agendamento automático e resumos executivos com IA. |
 | **[ezguide](https://github.com/JaoVile/ezguide)** | Criação de tours clicáveis e guias interativos de produto com editor, player e métricas de uso. |
 
-<sub>Outros projetos públicos: <a href="https://github.com/JaoVile/agendapp">agendapp</a> (PWA de agendamento com Google Meet e Calendar) · <a href="https://github.com/JaoVile/slidecoop">slidecoop</a> (apresentações colaborativas por slide) · <a href="https://github.com/JaoVile/checkout-diario">checkout-diario</a> (resumo diário automático de dev com IA).</sub>
+<sub>Outros projetos públicos: <a href="https://github.com/JaoVile/agendapp">agendapp</a> · <a href="https://github.com/JaoVile/slidecoop">slidecoop</a> · <a href="https://github.com/JaoVile/checkout-diario">checkout-diario</a>.</sub>
 
-### Stack principal
+### Formação & Certificações
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-111d36?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-111d36?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111d36?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8) ![Python](https://img.shields.io/badge/Python-111d36?style=for-the-badge&logo=python&logoColor=FFD43B) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-111d36?style=for-the-badge&logo=nodedotjs&logoColor=83CD29) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111d36?style=for-the-badge&logo=postgresql&logoColor=72A7D3) ![Supabase](https://img.shields.io/badge/Supabase-111d36?style=for-the-badge&logo=supabase&logoColor=3ECF8E) ![Google Gemini](https://img.shields.io/badge/Gemini_API-111d36?style=for-the-badge&logo=googlegemini&logoColor=8E75B2) ![Vercel](https://img.shields.io/badge/Vercel-111d36?style=for-the-badge&logo=vercel&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-111d36?style=for-the-badge&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux-111d36?style=for-the-badge&logo=linux&logoColor=FCC624) ![Vitest](https://img.shields.io/badge/Vitest-111d36?style=for-the-badge&logo=vitest&logoColor=6E9F18) ![Playwright](https://img.shields.io/badge/Playwright-111d36?style=for-the-badge&logo=playwright&logoColor=45BA4B)
+- **ADS (Análise e Desenvolvimento de Sistemas) — UNINASSAU** *(jan/2024 – dez/2025)* · **GPA 8,6/10** (notas máximas em Arquitetura de Software, Cloud Computing e Machine Learning)
+- **Oracle Certified Generative AI Professional** *(set/2025)*
+- **CS50: Introduction to Computer Science — Harvard** *(2026, em andamento)*
+- **Python Back-End Bootcamp — DIO & Santander** *(2025, 58h)*
+- **AWS Educate: Introduction to Cloud 101** *(jul/2025)*
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
@@ -45,11 +65,25 @@ Também sou **cofundador e líder técnico do [Gnomon](https://github.com/JaoVil
 
 ### About me
 
-I'm **João Marcos Ferreira Vilela**, a full stack developer focused on web products, API integrations, and applied AI automation. I build software meant to run in production, from UI and state to Postgres schemas, scheduled jobs, webhooks, and bots.
+I'm **João Marcos Ferreira Vilela**, a full-stack engineer focused on shipping software that runs reliably in production — across UI, APIs, databases, queues, webhooks, messaging bots, and post-deploy observability.
 
-I'm also **co-founder and tech lead of [Gnomon](https://github.com/JaoVile/Gnomon)**, an indoor wayfinding PWA.
+**Languages:** Portuguese (native) · **English C1 Advanced** (`Duolingo English Test 130, 2026`) · Spanish (intermediate).
 
-### Featured projects
+### Experience
+
+- **Technical Operations Analyst — B2B Services & Automation Company** *(Mar/2026 – present)*
+  - WhatsApp bot platform running across **23 organizations** (14 onboarded in 4 months after standardizing the rollout workflow).
+  - Multi-agent AI assistant in production with **RAG and human handoff**.
+  - **ERP ↔ WhatsApp integrations across 6 platforms** (billing, bank slips, and PIX).
+  - **126 verified technical deliveries in 4 months**.
+  - Production reliability: PostgreSQL replication monitoring, 2-hour backups with 24-copy rotation and S3 mirroring, Docker Swarm + Traefik, and PM2 cluster.
+- **Co-founder & Full-Stack Engineer — [Gnomon](https://github.com/JaoVile/Gnomon)** *(Oct/2025 – Jun/2026)*
+  - Indoor wayfinding PWA built with end-to-end TypeScript architecture and Cypress E2E testing.
+  - **1st place among ADS cohorts** and selected for **Phase 1 of Programa Centelha 3 Pernambuco**.
+- **Freelance Web Developer** *(2023 – 2025)*
+  - Production web platforms delivered for real clients (React/Vite, Next.js + Stripe).
+
+### 6 featured projects
 
 | Project | What it demonstrates |
 | --- | --- |
@@ -60,19 +94,45 @@ I'm also **co-founder and tech lead of [Gnomon](https://github.com/JaoVile/Gnomo
 | **[api-busca](https://github.com/JaoVile/api-busca)** | Automated daily reporting via external APIs and WhatsApp with encrypted credentials (`AES-256-GCM`), scheduled delivery, and optional AI executive summaries. |
 | **[ezguide](https://github.com/JaoVile/ezguide)** | Interactive clickable product tours and walkthroughs with editor, player, and usage analytics. |
 
-<sub>More public work: <a href="https://github.com/JaoVile/agendapp">agendapp</a> (scheduling PWA with Google Meet & Calendar) · <a href="https://github.com/JaoVile/slidecoop">slidecoop</a> (collaborative slide decks) · <a href="https://github.com/JaoVile/checkout-diario">checkout-diario</a> (local-first AI daily dev summaries).</sub>
+<sub>More public work: <a href="https://github.com/JaoVile/agendapp">agendapp</a> · <a href="https://github.com/JaoVile/slidecoop">slidecoop</a> · <a href="https://github.com/JaoVile/checkout-diario">checkout-diario</a>.</sub>
 
-### What I focus on
+### Education & Certifications
 
-- **Applied AI in real workflows:** streaming chat, structured tool-calling, RAG, TTS voice, and cost-aware context pruning.
-- **Automation & integrations:** scheduled serverless pipelines, Telegram/WhatsApp bots, Google APIs, and encrypted credentials.
-- **Engineering discipline:** strict TypeScript, PostgreSQL/Supabase modeling, rolling retention, and automated testing (Vitest & Playwright).
+- **Systems Analysis & Development (ADS) — UNINASSAU** *(Jan/2024 – Dec/2025)* · **GPA 8.6/10** (top marks in Software Architecture, Cloud Computing, and Machine Learning)
+- **Oracle Certified Generative AI Professional** *(Sep/2025)*
+- **CS50: Introduction to Computer Science — Harvard** *(2026, in progress)*
+- **Python Back-End Bootcamp — DIO & Santander** *(2025, 58h)*
+- **AWS Educate: Introduction to Cloud 101** *(Jul/2025)*
+
+<img src="./assets/divider.svg" alt="" width="100%" />
+
+## Stack
+
+**Linguagens · Languages**
+<br/>
+![TypeScript](https://img.shields.io/badge/TypeScript-111d36?style=for-the-badge&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-111d36?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![Python](https://img.shields.io/badge/Python-111d36?style=for-the-badge&logo=python&logoColor=FFD43B) ![SQL](https://img.shields.io/badge/SQL-111d36?style=for-the-badge&logo=postgresql&logoColor=72A7D3) ![C#](https://img.shields.io/badge/C%23-111d36?style=for-the-badge&logo=dotnet&logoColor=512BD4)
+
+**Front & Back**
+<br/>
+![React](https://img.shields.io/badge/React-111d36?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-111d36?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111d36?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8) ![Node.js](https://img.shields.io/badge/Node.js-111d36?style=for-the-badge&logo=nodedotjs&logoColor=83CD29) ![Hono](https://img.shields.io/badge/Hono-111d36?style=for-the-badge&logo=hono&logoColor=E36002) ![Express](https://img.shields.io/badge/Express-111d36?style=for-the-badge&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-111d36?style=for-the-badge&logo=fastapi&logoColor=009688) ![.NET](https://img.shields.io/badge/.NET-111d36?style=for-the-badge&logo=dotnet&logoColor=512BD4)
+
+**Dados · Data**
+<br/>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111d36?style=for-the-badge&logo=postgresql&logoColor=72A7D3) ![TimescaleDB](https://img.shields.io/badge/TimescaleDB-111d36?style=for-the-badge&logo=timescale&logoColor=FDB515) ![Supabase](https://img.shields.io/badge/Supabase-111d36?style=for-the-badge&logo=supabase&logoColor=3ECF8E) ![MySQL](https://img.shields.io/badge/MySQL-111d36?style=for-the-badge&logo=mysql&logoColor=4479A1) ![Prisma](https://img.shields.io/badge/Prisma-111d36?style=for-the-badge&logo=prisma&logoColor=white) ![Alembic](https://img.shields.io/badge/Alembic-111d36?style=for-the-badge&logo=python&logoColor=efc36b)
+
+**IA & Automação · AI & Automation**
+<br/>
+![Claude](https://img.shields.io/badge/Claude-111d36?style=for-the-badge&logo=anthropic&logoColor=D97757) ![Gemini](https://img.shields.io/badge/Gemini-111d36?style=for-the-badge&logo=googlegemini&logoColor=8E75B2) ![n8n](https://img.shields.io/badge/n8n-111d36?style=for-the-badge&logo=n8n&logoColor=EA4B71)
+
+**Infra & Testes · Infra & Testing**
+<br/>
+![Docker](https://img.shields.io/badge/Docker-111d36?style=for-the-badge&logo=docker&logoColor=2496ED) ![AWS](https://img.shields.io/badge/AWS-111d36?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900) ![Vercel](https://img.shields.io/badge/Vercel-111d36?style=for-the-badge&logo=vercel&logoColor=white) ![Railway](https://img.shields.io/badge/Railway-111d36?style=for-the-badge&logo=railway&logoColor=white) ![Hostinger](https://img.shields.io/badge/Hostinger-111d36?style=for-the-badge&logo=hostinger&logoColor=673DE6) ![Fly.io](https://img.shields.io/badge/Fly.io-111d36?style=for-the-badge&logo=flydotio&logoColor=7B3BE2) ![Linux](https://img.shields.io/badge/Linux-111d36?style=for-the-badge&logo=linux&logoColor=FCC624) ![Playwright](https://img.shields.io/badge/Playwright-111d36?style=for-the-badge&logo=playwright&logoColor=45BA4B) ![Cypress](https://img.shields.io/badge/Cypress-111d36?style=for-the-badge&logo=cypress&logoColor=69D3A7) ![Vitest](https://img.shields.io/badge/Vitest-111d36?style=for-the-badge&logo=vitest&logoColor=6E9F18) ![Biome](https://img.shields.io/badge/Biome-111d36?style=for-the-badge&logo=biome&logoColor=60A5FA) ![ruff](https://img.shields.io/badge/ruff-111d36?style=for-the-badge&logo=ruff&logoColor=D7FF64)
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
 ## 📬 Contato · Contact
 
-Aberto a oportunidades em **desenvolvimento full stack, backend, automação e IA aplicada** · Open to full stack, backend, automation, and applied AI roles.
+Aberto a oportunidades remotas em **engenharia full-stack, integrações de IA, automação e operações em produção** · Open to remote roles in **full-stack engineering, AI integrations, automation, and production operations**.
 
 - **Portfólio / Portfolio:** [joaovilela.vercel.app](https://joaovilela.vercel.app)
 - **LinkedIn:** [joao-marcos-ferreira-vilela](https://www.linkedin.com/in/joao-marcos-ferreira-vilela/)

@@ -26,14 +26,14 @@ Também sou **cofundador e líder técnico do [Gnomon](https://github.com/JaoVil
 
 | Projeto | O que entrega |
 | --- | --- |
-| **[Touvie](https://github.com/JaoVile/Touvie)** | **Life OS pessoal** com rotina, metas, finanças e treino em Next.js 15 + Supabase, integrado ao assistente **Vie** (streaming SSE, tool-calling e voz via Gemini TTS) e bot no Telegram. |
-| **[VaiGerar](https://github.com/JaoVile/VaiGerar)** | **Caçador de ofertas e bugs de preço 24/7 na nuvem:** coleta 34 canais públicos do Telegram, calcula mediana histórica no Postgres, detecta quedas extremas e parcelas anômalas com deduplicação e **524 testes** automatizados. |
+| **[touvie](https://github.com/JaoVile/touvie)** | **Life OS pessoal** com rotina, metas, finanças (Open Finance / Pluggy) e treino em Next.js 15 + Supabase, integrado ao assistente **Vie / Toube** (streaming SSE, voz Gemini TTS), app Android Capacitor e bot no Telegram. |
+| **[vaigerar](https://github.com/JaoVile/vaigerar)** | **Caçador de ofertas e bugs de preço 24/7 na nuvem:** coleta 34 canais públicos do Telegram, calcula mediana histórica no Postgres, detecta quedas extremas e parcelas anômalas com deduplicação e **538 testes** automatizados. |
 | **[allchats](https://github.com/JaoVile/allchats)** | Plataforma multi-tenant de atendimento com **RAG**, uso de ferramentas, encaminhamento humano, simulador de WhatsApp e modo demo sem chave de API. |
-| **[API_Busca](https://github.com/JaoVile/API_Busca)** | Automação de relatórios diários via APIs e WhatsApp, com credenciais criptografadas (`AES-256-GCM`), agendamento automático e resumos executivos com IA. |
-| **[agendapp](https://github.com/JaoVile/agendapp)** | PWA de agendamento com criação instantânea de Google Meet e sincronização bidirecional com o Google Calendar (Next.js 16 · React 19 · Supabase). |
-| **[Gnomon](https://github.com/JaoVile/Gnomon)** | PWA de navegação em ambientes internos com mapas interativos e busca de pontos de interesse. Atuação como cofundador e líder técnico. |
+| **[workout-api](https://github.com/JaoVile/workout-api)** | API FastAPI + interface web dark-mode para geração personalizada de treinos com base em perfil físico, equipamentos, lesões e descrição livre. |
+| **[api-busca](https://github.com/JaoVile/api-busca)** | Automação de relatórios diários via APIs e WhatsApp, com credenciais criptografadas (`AES-256-GCM`), agendamento automático e resumos executivos com IA. |
+| **[ezguide](https://github.com/JaoVile/ezguide)** | Criação de tours clicáveis e guias interativos de produto com editor, player e métricas de uso. |
 
-<sub>Outros projetos públicos: <a href="https://github.com/JaoVile/ezguide">ezguide</a> (tours clicáveis de produto) · <a href="https://github.com/JaoVile/slidecoop">slidecoop</a> (apresentações colaborativas por slide) · <a href="https://github.com/JaoVile/checkout-diario">checkout-diario</a> (resumo diário automático de dev com IA).</sub>
+<sub>Outros projetos públicos: <a href="https://github.com/JaoVile/agendapp">agendapp</a> (PWA de agendamento com Google Meet e Calendar) · <a href="https://github.com/JaoVile/slidecoop">slidecoop</a> (apresentações colaborativas por slide) · <a href="https://github.com/JaoVile/checkout-diario">checkout-diario</a> (resumo diário automático de dev com IA).</sub>
 
 ### Stack principal
 
@@ -53,14 +53,14 @@ I'm also **co-founder and tech lead of [Gnomon](https://github.com/JaoVile/Gnomo
 
 | Project | What it demonstrates |
 | --- | --- |
-| **[Touvie](https://github.com/JaoVile/Touvie)** | **Personal Life OS** covering routines, goals, finances, and workouts (Next.js 15 + Supabase), paired with **Vie** (streaming SSE chat, tool-calling, Gemini TTS voice) and a Telegram bot. |
-| **[VaiGerar](https://github.com/JaoVile/VaiGerar)** | **24/7 cloud deal & price-bug hunter:** ingests 34 public Telegram channels, computes historical price medians in Postgres, flags extreme drops and anomalous installments with deduplicated alerts, and ships with **524 automated tests**. |
+| **[touvie](https://github.com/JaoVile/touvie)** | **Personal Life OS** covering routines, goals, finances (Open Finance / Pluggy), and workouts (Next.js 15 + Supabase), paired with **Vie / Toube** (streaming SSE chat, Gemini TTS voice), an Android Capacitor app, and a Telegram bot. |
+| **[vaigerar](https://github.com/JaoVile/vaigerar)** | **24/7 cloud deal & price-bug hunter:** ingests 34 public Telegram channels, computes historical price medians in Postgres, flags extreme drops and anomalous installments with deduplicated alerts, and ships with **538 automated tests**. |
 | **[allchats](https://github.com/JaoVile/allchats)** | Multi-tenant WhatsApp automation platform with **RAG**, tool-calling, human handoff, built-in chat simulator, and a zero-key demo mode. |
-| **[API_Busca](https://github.com/JaoVile/API_Busca)** | Automated daily reporting via external APIs and WhatsApp with encrypted credentials (`AES-256-GCM`), scheduled delivery, and optional AI executive summaries. |
-| **[agendapp](https://github.com/JaoVile/agendapp)** | Appointment scheduling PWA with instant Google Meet booking and two-way Google Calendar sync (Next.js 16 · React 19 · Supabase). |
-| **[Gnomon](https://github.com/JaoVile/Gnomon)** | Indoor wayfinding PWA featuring interactive maps and point-of-interest search. Role: co-founder and tech lead. |
+| **[workout-api](https://github.com/JaoVile/workout-api)** | FastAPI service + dark-mode web UI that generates personalized workout plans from physical stats, equipment, injuries, and free-text goals. |
+| **[api-busca](https://github.com/JaoVile/api-busca)** | Automated daily reporting via external APIs and WhatsApp with encrypted credentials (`AES-256-GCM`), scheduled delivery, and optional AI executive summaries. |
+| **[ezguide](https://github.com/JaoVile/ezguide)** | Interactive clickable product tours and walkthroughs with editor, player, and usage analytics. |
 
-<sub>More public work: <a href="https://github.com/JaoVile/ezguide">ezguide</a> (clickable product tours) · <a href="https://github.com/JaoVile/slidecoop">slidecoop</a> (collaborative slide decks) · <a href="https://github.com/JaoVile/checkout-diario">checkout-diario</a> (local-first AI daily dev summaries).</sub>
+<sub>More public work: <a href="https://github.com/JaoVile/agendapp">agendapp</a> (scheduling PWA with Google Meet & Calendar) · <a href="https://github.com/JaoVile/slidecoop">slidecoop</a> (collaborative slide decks) · <a href="https://github.com/JaoVile/checkout-diario">checkout-diario</a> (local-first AI daily dev summaries).</sub>
 
 ### What I focus on
 

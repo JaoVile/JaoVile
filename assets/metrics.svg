@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="126" viewBox="0 0 1200 126" role="img" aria-labelledby="title desc">
+  <title id="title">Indicadores de impacto — João Vilela</title>
+  <desc id="desc">23 org bots em produção, 126 entregas técnicas em 4 meses, 6 integrações ERP, 538 testes automatizados no vaigerar e Inglês C1 Advanced.</desc>
+  <defs>
+    <linearGradient id="kpi-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#091127"/>
+      <stop offset=".5" stop-color="#111d36"/>
+      <stop offset="1" stop-color="#0a1530"/>
+    </linearGradient>
+    <linearGradient id="kpi-gold" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#fff1c7"/>
+      <stop offset=".55" stop-color="#efc36b"/>
+      <stop offset="1" stop-color="#cf9141"/>
+    </linearGradient>
+    <linearGradient id="kpi-div" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#efc36b" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#efc36b" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#efc36b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="126" rx="16" fill="url(#kpi-bg)"/>
+  <rect x=".5" y=".5" width="1199" height="125" rx="15.5" fill="none" stroke="#d9b363" stroke-opacity=".24"/>
+
+  <!-- Subtle vertical dividers -->
+  <line x1="240" y1="22" x2="240" y2="104" stroke="url(#kpi-div)" stroke-width="1"/>
+  <line x1="480" y1="22" x2="480" y2="104" stroke="url(#kpi-div)" stroke-width="1"/>
+  <line x1="720" y1="22" x2="720" y2="104" stroke="url(#kpi-div)" stroke-width="1"/>
+  <line x1="960" y1="22" x2="960" y2="104" stroke="url(#kpi-div)" stroke-width="1"/>
+
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <!-- KPI 1 -->
+    <text x="120" y="59" font-size="38" font-weight="800" fill="url(#kpi-gold)">23</text>
+    <text x="120" y="83" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#edf1fa">ORG BOTS</text>
+    <text x="120" y="101" font-size="11" fill="#8ea3c6">em produção · live</text>
+
+    <!-- KPI 2 -->
+    <text x="360" y="59" font-size="38" font-weight="800" fill="url(#kpi-gold)">126</text>
+    <text x="360" y="83" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#edf1fa">ENTREGAS · 4M</text>
+    <text x="360" y="101" font-size="11" fill="#8ea3c6">verificadas · shipped</text>
+
+    <!-- KPI 3 -->
+    <text x="600" y="59" font-size="38" font-weight="800" fill="url(#kpi-gold)">6</text>
+    <text x="600" y="83" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#edf1fa">INTEGRAÇÕES ERP</text>
+    <text x="600" y="101" font-size="11" fill="#8ea3c6">ERP ↔ WhatsApp</text>
+
+    <!-- KPI 4 -->
+    <text x="840" y="59" font-size="38" font-weight="800" fill="url(#kpi-gold)">538</text>
+    <text x="840" y="83" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#edf1fa">TESTES · VAIGERAR</text>
+    <text x="840" y="101" font-size="11" fill="#8ea3c6">automatizados · CI</text>
+
+    <!-- KPI 5 -->
+    <text x="1080" y="59" font-size="38" font-weight="800" fill="url(#kpi-gold)">C1</text>
+    <text x="1080" y="83" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#edf1fa">INGLÊS · DET 130</text>
+    <text x="1080" y="101" font-size="11" fill="#8ea3c6">Advanced · 2026</text>
+  </g>
+</svg>
